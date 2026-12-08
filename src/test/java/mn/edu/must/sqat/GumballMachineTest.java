@@ -147,4 +147,14 @@ class GumballMachineTest {
         assertEquals(State.IDLE, m.getState());
         assertEquals(3, m.getGumballs());
     }
+
+    // ---------- Хэсэг D: регресс (checker-ийн сөрөг жишээ) ----------
+    @Test
+    void regression_init1_insertCoin_turnCrank_coinCleared() {
+        GumballMachine m = new GumballMachine(1);
+        m.insertCoin();
+        m.turnCrank();
+        assertEquals(State.SOLD_OUT, m.getState());
+        assertFalse(m.hasCoin());   // I3: hasCoin <=> READY
+    }
 }
