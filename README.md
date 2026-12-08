@@ -13,7 +13,7 @@
 openjdk version "17.0.21.0.3" 2026-10-24
 OpenJDK Runtime Environment (build 17.0.21.0.3+1-1-24.04.1-Ubuntu)
 OpenJDK 64-Bit Server VM (build 17.0.21.0.3+1-1-24.04.1-Ubuntu, mixed mode, sharing)
-[1mApache Maven 3.8.7[m
+Apache Maven 3.8.7
 Maven home: /usr/share/maven
 Java version: 17.0.21.0.3, vendor: Ubuntu, runtime: /usr/lib/jvm/java-17-openjdk-amd64
 Default locale: en, platform encoding: UTF-8
